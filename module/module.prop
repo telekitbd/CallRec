@@ -1,0 +1,6 @@
+id=callrec_root
+name=CallRec Root
+version=0.1
+versionCode=1
+author=CallRec
+description=Records both sides of VoIP calls (Android 13+, experimental)
